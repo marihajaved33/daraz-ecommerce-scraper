@@ -1,20 +1,20 @@
-# Daraz E-Commerce Web Scraper & Data Pipeline 🛒📊
+# Daraz E-Commerce Web Scraper & Data Pipeline 
 
 An automated, anti-bot resilient web scraper for **Daraz.pk** built with Python, `undetected-chromedriver`, `BeautifulSoup4`, and `Pandas`. Designed for Data Science research and web data extraction, this tool extracts high-level search results as well as granular product details (prices, seller ratings, shipping fees, materials, and return policies) while bypassing modern anti-bot detection and captcha checks.
 
 ---
 
-## 🌟 Features
+##  Features
 
 - **Listing-Level Scraping**: Automatically traverses catalog search results to collect product titles, URLs, sales volume (`Items Sold`), and preview rating counts.
 - **Deep Product Page Crawling**: Visits individual product detail pages (PDP) to harvest detailed metadata.
 - **Anti-Bot Bypass**: Uses `undetected-chromedriver` alongside dynamic humanized scrolling routines to evade Daraz's bot detection.
 - **Key Metadata Extracted**:
-  - 💰 Current Price, Original Price, and Discount
-  - ⭐ Product Ratings, Review Counts, and Seller Rating
-  - 🚚 Shipping Fee and Estimated Delivery Duration
-  - 🏷️ Brand Identification & Keyword-Based Material Extraction (e.g., Fleece, Cotton, Polyester)
-  - 🛡️ Return Policy and Warranty Status
+  -  Current Price, Original Price, and Discount
+  -  Product Ratings, Review Counts, and Seller Rating
+  -  Shipping Fee and Estimated Delivery Duration
+  -  Brand Identification & Keyword-Based Material Extraction (e.g., Fleece, Cotton, Polyester)
+  -  Return Policy and Warranty Status
 - **Structured Data Export**: Normalizes, cleans, and exports scraped data into a structured `.csv` format ready for exploratory data analysis (EDA).
 
 ---
@@ -28,7 +28,7 @@ An automated, anti-bot resilient web scraper for **Daraz.pk** built with Python,
 
 ---
 
-## 📁 Repository Structure
+##  Repository Structure
 
 ```text
 ├── daraz_scraper.py      # Main scraping script
@@ -65,7 +65,7 @@ pip install -r requirements.txt
 
 ---
 
-## 💻 Usage
+##  Usage
 
 Run the main scraper:
 ```bash
@@ -84,7 +84,7 @@ OUTPUT_FILE = "daraz_products.csv"                      # Output CSV name
 
 ---
 
-## 📊 Dataset Schema
+##  Dataset Schema
 
 | Field | Description |
 | :--- | :--- |
@@ -108,12 +108,10 @@ OUTPUT_FILE = "daraz_products.csv"                      # Output CSV name
 
 ---
 
-## ⚖️ Disclaimer
+##  Disclaimer
 
 This repository was developed strictly for academic and educational purposes as part of a Data Science coursework assignment. Please ensure compliant usage by reviewing Daraz's Terms of Service and `robots.txt`.
 
 ---
 
-## 📜 License
 
-Distributed under the MIT License. See `LICENSE` for details.
