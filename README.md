@@ -19,7 +19,7 @@ An automated, anti-bot resilient web scraper for **Daraz.pk** built with Python,
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **Language**: Python 3.8+
 - **Automation & Anti-Detection**: `undetected-chromedriver`, `Selenium`
@@ -39,7 +39,7 @@ An automated, anti-bot resilient web scraper for **Daraz.pk** built with Python,
 
 ---
 
-## 🚀 Installation & Setup
+##  Installation & Setup
 
 ### 1. Clone the Repository
 ```bash
